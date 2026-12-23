@@ -85,52 +85,6 @@ The repository also includes a project report and presentation summarizing the a
 └── README.md
 ```
 
-## Getting Started
-
-### Prerequisites
-
-Install the following:
-
-- Python 3.x
-- Jupyter Notebook or JupyterLab
-- PostgreSQL and pgAdmin
-- Power BI Desktop (to open the `.pbix` dashboard)
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-cd customer-trends-data-analysis-SQL-Python-PowerBI
-```
-
-### 2. Install Python dependencies
-
-```bash
-pip install pandas sqlalchemy psycopg2-binary jupyter
-```
-
-### 3. Run the notebook
-
-Open `Customer_Shopping_Behavior_Analysis.ipynb` in Jupyter and run the cells in order.
-
-The notebook loads `customer_shopping_behavior.csv`, explores and prepares the data, creates derived fields, and demonstrates loading the prepared data into a SQL database.
-
-### 4. Configure PostgreSQL
-
-1. Start PostgreSQL and create a database named `customer_behavior`.
-2. Update the database connection settings in the notebook with your own PostgreSQL username, password, host, port, and database name.
-3. Run the database-loading section of the notebook. It creates/replaces the `customer` table with the prepared DataFrame.
-
-**Security note:** Do not commit database passwords or other credentials to GitHub. Use environment variables or a local configuration file excluded through `.gitignore` when configuring your own connection.
-
-### 5. Run the SQL analysis
-
-Open `customer_behavior_sql_queries.sql` in pgAdmin or another PostgreSQL client, connect to the database containing the `customer` table, and execute the queries.
-
-### 6. Explore the Power BI dashboard
-
-Open `customer_behavior_dashboard.pbix` using Power BI Desktop. If prompted, configure the data source to point to your local database or the relevant prepared data source.
-
 ## Key Skills Demonstrated
 
 - Data cleaning and preprocessing
